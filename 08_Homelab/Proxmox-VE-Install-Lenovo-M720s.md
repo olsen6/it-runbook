@@ -15,7 +15,7 @@ I bought a used business PC to run 24/7 as my homelab server. The plan is self-h
 ## Environment
 - **Host:** Lenovo M720s SFF ("Olympus"), Intel i5-8400 (6 cores), 8 GB RAM, 256 GB Samsung NVMe, integrated graphics only
 - **Hypervisor:** Proxmox VE 9.2, hostname `olympus.lab`
-- **Network:** wired to the home router through a wall jack, static IP on the home LAN. A separate router (R7800 with OpenWrt) will isolate the lab later.
+- **Network:** on its own lab network behind a Netgear R7800 running OpenWrt, with a static IP ([router build](../03_Networking/OpenWrt-Lab-Router-Netgear-R7800.md))
 - **VMs:** VM 100 `hermes`, Debian 13 Docker host ([apps running on it](Self-Hosted-Apps-Docker-hermes.md))
 - **Backups:** nightly, with a second copy on my PC ([how](Proxmox-Backups-Second-Copy-on-PC.md))
 - **Remote access:** Tailscale on the server, my PC, and my phone

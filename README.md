@@ -1,6 +1,6 @@
 # IT Runbook — Olsen Romelus
 
-My notes from fixing things, building labs, and breaking my own setup. Mostly Linux and homelab work so far. Active Directory, networking, and Windows entries are coming as I do them.
+My notes from fixing things, building labs, and breaking my own setup. Mostly Linux, homelab, and networking so far. Active Directory and Windows entries are coming as I do them.
 
 ---
 
@@ -23,6 +23,9 @@ I'm Olsen. I'm going for help desk and desktop support roles, with cybersecurity
 | [Self-Hosted Apps on hermes](08_Homelab/Self-Hosted-Apps-Docker-hermes.md) | Lab Build | Homelab / Containers | Portainer, Uptime Kuma, Pi-hole over Tailscale, Jellyfin, and Navidrome in Docker |
 | [Nightly Proxmox Backups with a Second Copy on My PC](08_Homelab/Proxmox-Backups-Second-Copy-on-PC.md) | Lab Build | Homelab / Backup and Recovery | Nightly VM backups, an old Windows drive wiped for storage, and an automatic daily copy with rsync |
 | [Tailscale Install Failed: Old Package List, Full Disk, No Reboot](07_Linux/Tailscale-Install-Disk-Full-Kernel-Mismatch.md) | Ticket | Linux / Package Management / Networking | Three stacked problems found by reading logs: stale mirrors, full root partition, kernel not rebooted |
+| [Lab Router: OpenWrt on a Netgear R7800](03_Networking/OpenWrt-Lab-Router-Netgear-R7800.md) | Lab Build | Networking / Homelab | Flashed a used router with OpenWrt and moved the homelab onto its own network, with a reserved IP for `hermes` and Pi-hole for every device |
+| [Locked Out of My New Router: LAN IP Saved as /32](03_Networking/OpenWrt-Lockout-Missing-Subnet-Prefix.md) | Ticket | Networking / Router Configuration | A missing `/24` killed DHCP and locked me out, so I got back in over IPv6 |
+| [No Internet With Tailscale On: DNS Pointed at a Down VM](03_Networking/Tailscale-DNS-Override-Single-Point-of-Failure.md) | Ticket | Networking / DNS | All DNS went to one VM, so I moved Pi-hole to the router's DHCP |
 
 ---
 
@@ -30,11 +33,12 @@ I'm Olsen. I'm going for help desk and desktop support roles, with cybersecurity
 
 | Folder | Contents |
 |--------|----------|
+| `03_Networking/` | Router setup, DNS, DHCP, and network troubleshooting |
 | `07_Linux/` | Linux installs, configuration, and troubleshooting |
 | `08_Homelab/` | Homelab server builds: Proxmox, VMs, and self-hosted services |
 | `_templates/` | Templates for each type of entry: **Ticket**, **Lab Build**, and **Quick Reference** |
 
-More folders (Active Directory, Networking, Windows, PowerShell) get added once I have real entries for them.
+More folders (Active Directory, Windows, PowerShell) get added once I have real entries for them.
 
 ---
 
