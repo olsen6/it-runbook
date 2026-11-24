@@ -65,5 +65,4 @@ Get my first real apps running on the homelab: a dashboard to manage containers,
 - Uptime Kuma runs on the same server it watches. If `olympus` dies completely, nothing alerts me. I need an outside check eventually.
 
 ## Next
-- More RAM for `olympus`, then the cyber lab
 - ~~New router (R7800 with OpenWrt): move the LAN, reserve `hermes`'s IP, and hand Pi-hole to every device~~ Done: [Lab Router](../03_Networking/OpenWrt-Lab-Router-Netgear-R7800.md)

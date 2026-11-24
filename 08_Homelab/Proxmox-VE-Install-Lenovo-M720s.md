@@ -51,4 +51,3 @@ I bought a used business PC to run 24/7 as my homelab server. The plan is self-h
 ## Next
 - ~~Install Docker and the first apps on `hermes`~~ Done: [Self-Hosted Apps on hermes](Self-Hosted-Apps-Docker-hermes.md)
 - ~~Set up backups~~ Done: [Nightly Proxmox Backups](Proxmox-Backups-Second-Copy-on-PC.md)
-- Add a second 8 GB RAM stick, then build the cyber lab on an internal-only Proxmox network
