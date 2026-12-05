@@ -26,6 +26,9 @@ I'm Olsen. I'm going for help desk and desktop support roles, with cybersecurity
 | [Lab Router: OpenWrt on a Netgear R7800](03_Networking/OpenWrt-Lab-Router-Netgear-R7800.md) | Lab Build | Networking / Homelab | Flashed a used router with OpenWrt and moved the homelab onto its own network, with a reserved IP for `hermes` and Pi-hole for every device |
 | [Locked Out of My New Router: LAN IP Saved as /32](03_Networking/OpenWrt-Lockout-Missing-Subnet-Prefix.md) | Ticket | Networking / Router Configuration | A missing `/24` killed DHCP and locked me out, so I got back in over IPv6 |
 | [No Internet With Tailscale On: DNS Pointed at a Down VM](03_Networking/Tailscale-DNS-Override-Single-Point-of-Failure.md) | Ticket | Networking / DNS | All DNS went to one VM, so I moved Pi-hole to the router's DHCP |
+| [Uptime Kuma Said Pi-hole Was Down: Typo in the DNS Monitor](08_Homelab/Uptime-Kuma-False-Alert-DNS-Monitor-Typo.md) | Ticket | Homelab / Monitoring | A "down" alert that was really a typo, caught by reading the error code, and fixed from my phone |
+| [4 TB Media Drive for hermes](08_Homelab/Media-Drive-4TB-hermes.md) | Lab Build | Homelab / Storage | Tested a used drive with S.M.A.R.T., passed it through to a VM, then partitioned, formatted, and mounted it for media |
+| [Forgot My VM's Password](08_Homelab/Forgot-VM-Password-Reset-with-Guest-Agent.md) | Ticket | Linux / Account Access | Reset a forgotten Linux password from the Proxmox host with the QEMU guest agent |
 
 ---
 

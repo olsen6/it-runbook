@@ -62,4 +62,4 @@ Back up my Docker VM every night, and keep a second copy off the server. A backu
 
 ## Next
 - Test a restore to a new VM ID
-- Two 4 TB drives in RAID 1 for `olympus` once I buy them
+- ~~Two 4 TB drives in RAID 1 for `olympus` once I buy them~~ Went with one 4 TB drive for media for now: [4 TB Media Drive](Media-Drive-4TB-hermes.md). It's left out of these backups on purpose.

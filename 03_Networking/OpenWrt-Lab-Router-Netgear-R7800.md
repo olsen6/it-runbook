@@ -49,4 +49,4 @@ Get my homelab off the house network. I can't log into the house router, so I co
 
 ## Next
 - Back up the router config (System → Backup / Flash Firmware)
-- Set `hermes` to start at boot, since the lab network depends on it for DNS now
+- ~~Set `hermes` to start at boot, since the lab network depends on it for DNS now~~ Done

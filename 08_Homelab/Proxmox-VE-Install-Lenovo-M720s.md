@@ -4,7 +4,7 @@
 |---|---|
 | **Type** | Lab Build |
 | **Category** | Virtualization / Homelab |
-| **Environment** | Lenovo ThinkCentre M720s SFF (i5-8400, 8 GB RAM, 256 GB NVMe), Proxmox VE 9.2 |
+| **Environment** | Lenovo ThinkCentre M720s SFF (i5-8400, 8 GB RAM, 256 GB NVMe, 4 TB HDD), Proxmox VE 9.2 |
 | **Status** | In Progress |
 | **Tools** | Proxmox VE, `dd`, `sha256sum`, `lsblk`, UEFI/BIOS settings, Debian 13 |
 | **Skills** | Hypervisor installation, BIOS/UEFI configuration, static IP networking, Linux package repositories, VM provisioning |
@@ -14,6 +14,7 @@ I bought a used business PC to run 24/7 as my homelab server. The plan is self-h
 
 ## Environment
 - **Host:** Lenovo M720s SFF ("Olympus"), Intel i5-8400 (6 cores), 8 GB RAM, 256 GB Samsung NVMe, integrated graphics only
+- **Storage:** a used 4 TB HGST hard drive for media, passed through to `hermes` ([setup](Media-Drive-4TB-hermes.md))
 - **Hypervisor:** Proxmox VE 9.2, hostname `olympus.lab`
 - **Network:** on its own lab network behind a Netgear R7800 running OpenWrt, with a static IP ([router build](../03_Networking/OpenWrt-Lab-Router-Netgear-R7800.md))
 - **VMs:** VM 100 `hermes`, Debian 13 Docker host ([apps running on it](Self-Hosted-Apps-Docker-hermes.md))

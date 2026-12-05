@@ -15,7 +15,7 @@ Get my first real apps running on the homelab: a dashboard to manage containers,
 ## Environment
 - **Host VM:** `hermes`, Debian 13, 2 cores, 3 GB RAM, 40 GB disk, running on `olympus`
 - **Layout:** every app gets its own folder in `/srv` with a `compose.yaml` and its data next to it (`/srv/pihole`, `/srv/jellyfin`, etc.). One folder per app makes it easy to back up, move, or rebuild.
-- **Media:** `/srv/media` (movies, shows, music), shared into Jellyfin and Navidrome
+- **Media:** `/srv/media` (movies, shows, music) on its own 4 TB drive ([setup](Media-Drive-4TB-hermes.md)), shared into Jellyfin and Navidrome
 - **Access:** from my PC and phone over Tailscale. Nothing is open to the internet.
 
 | App | What it does | Port |
