@@ -29,6 +29,8 @@ I'm Olsen. I'm going for help desk and desktop support roles, with cybersecurity
 | [Uptime Kuma Said Pi-hole Was Down: Typo in the DNS Monitor](08_Homelab/Uptime-Kuma-False-Alert-DNS-Monitor-Typo.md) | Ticket | Homelab / Monitoring | A "down" alert that was really a typo, caught by reading the error code, and fixed from my phone |
 | [4 TB Media Drive for hermes](08_Homelab/Media-Drive-4TB-hermes.md) | Lab Build | Homelab / Storage | Tested a used drive with S.M.A.R.T., passed it through to a VM, then partitioned, formatted, and mounted it for media |
 | [Forgot My VM's Password](08_Homelab/Forgot-VM-Password-Reset-with-Guest-Agent.md) | Ticket | Linux / Account Access | Reset a forgotten Linux password from the Proxmox host with the QEMU guest agent |
+| [qBittorrent and Jackett on hermes, Locked to a Mullvad Exit Node](08_Homelab/qBittorrent-Jackett-Mullvad-Exit-Node-hermes.md) | Lab Build | Homelab / Containers / VPN | A torrent client in its own Tailscale container on a Mullvad exit node, with a tested kill switch, downloading straight to the media drive |
+| [Torrent Container Lost Its Mullvad Connection After a Restart](08_Homelab/Tailscale-Container-Mullvad-Exit-Node-Lost-After-Restart.md) | Ticket | Networking / VPN / Containers | Handshakes worked but no traffic came back; a stale Tailscale cache, fixed and proven with a restart |
 
 ---
 

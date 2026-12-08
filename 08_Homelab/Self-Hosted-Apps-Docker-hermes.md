@@ -25,6 +25,7 @@ Get my first real apps running on the homelab: a dashboard to manage containers,
 | Pi-hole | Blocks ads and trackers at the DNS level | 53 (DNS), 8080 (web) |
 | Jellyfin | Movie and TV server | 8096 |
 | Navidrome | Music server | 4533 |
+| qBittorrent + Jackett | Downloads and torrent search, only through Mullvad ([setup](qBittorrent-Jackett-Mullvad-Exit-Node-hermes.md)) | 8090 / 9117 (on `qbit`) |
 
 ## Steps
 1. Installed Docker Engine and the Compose plugin on `hermes`, added my user to the `docker` group, and tested with `docker run hello-world`.
